@@ -10,6 +10,34 @@ def display_welcome():
 
 display_welcome()
 
+
+def get_valid_age():
+    while True:
+        try:
+            mothers_age = int(input("Please Enter your age : "))
+            if 1 <= mothers_age <= 100:
+                return mothers_age
+            else:
+             print("Age must be between 1 year to 100 years ")
+        
+        except ValueError:
+          print("Invalid Input Please try again")
+    
+# Function to Validate Pregnancy Months
+
+def get_valid_pregnancy_month():
+    while True:
+        try:
+            month = int(input("Enter pregnancy month (1-9): "))
+            if 1 <= month <= 9:
+                return month
+            else:
+                print("Pregnancy months should be between 1 to 9")
+        except ValueError:
+            print("Pease enter Valid Month")
+            
+        
+
 # function to register a new mother in the MamaCare Database
 mothers = []
 
@@ -17,11 +45,10 @@ def register_mother():
     print("\n **** Mother Registration Official Portal****")
     
     name = input("Enter Mother's full name :" )
-    age =  int(input("Enter Mother's age : " ))
+    age =  get_valid_age()
     phone = int(input("Enter Mother's telephone number: " ))
     email = input("Enter Mother's email address: ")
-    pregnancy_month = int(input("Enter pregnancy month (1-9): "))
-    
+    pregnancy_month = get_valid_pregnancy_month()
     
     mother = {
         "name": name,
@@ -69,7 +96,7 @@ def main_menu():
                 print("Welcome to the Registered Mother Page.")
 
                 for index, mother in enumerate(mothers):
-                    print(index + 1, ":" + mother["name"])
+                    print(index + 1, ": " +  mother["name"])
 
                 selection = int(input("Select Mother's number: "))
                 if 1 <= selection <= len(mothers):
