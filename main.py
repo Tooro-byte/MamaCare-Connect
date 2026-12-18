@@ -35,18 +35,48 @@ def get_valid_pregnancy_month():
                 print("Pregnancy months should be between 1 to 9")
         except ValueError:
             print("Pease enter Valid Month")
-            
-        
 
+# Get Name without errors
+def get_valid_name():
+    while True:
+        name = input("Enter Mother full name: ")
+        name = name.strip()
+        if name == "":
+            print("Name Field can not be empty")   
+        elif not name.replace(" ", "").isalpha():
+            print("Name should contain only letters")
+        else:
+            return name
+
+#  Get valid Phone number from user
+def get_valid_phone_number():
+    phone_num = input("Enter Valid telephone number : ")
+    phone_num = phone_num.strip()
+    
+    if phone_num == "":
+        print("Telephone number can not be empty")
+    
+    elif not phone_num.isdigit():
+        print("Only digits are allowed as valid entries")
+    
+    elif len(phone_num)!= 10:
+        print("Phone number should be only 10 digits")
+    elif not phone_num.startswith("0"):
+        print("Your telephone number MUST start with a zero")
+    else:
+        return phone_num
+    
+    
+    
 # function to register a new mother in the MamaCare Database
 mothers = []
 
 def register_mother():
     print("\n **** Mother Registration Official Portal****")
     
-    name = input("Enter Mother's full name :" )
+    name = get_valid_name()
     age =  get_valid_age()
-    phone = int(input("Enter Mother's telephone number: " ))
+    phone = get_valid_phone_number()
     email = input("Enter Mother's email address: ")
     pregnancy_month = get_valid_pregnancy_month()
     
