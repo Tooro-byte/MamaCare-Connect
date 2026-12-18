@@ -2,6 +2,7 @@
 # Maternal Health Education and Care-Support Application
 
 from datetime import datetime, date
+import json
 # ==================================================================
 def display_welcome():
     print("===================================")
@@ -87,8 +88,9 @@ def get_valid_email():
         else:
             return email_id
 
-# ==============================================================================
+# ===========================================================
 # function to register a new mother in the MamaCare Memory
+# ===========================================================
 mothers = []
 
 def register_mother():
@@ -146,8 +148,9 @@ def search_mother():
         else:
             print("No mother found with that phone number.")
 
-# =======================================================================
+# ================================================
 # Scheduling a Mother's Antenatal Appointment 
+# ================================================
 def schedule_appointment():
     print("\n Mother Antenatal Appointment schedule ")
     search_phone = get_valid_phone_number()
@@ -161,6 +164,7 @@ def schedule_appointment():
                         print("Appointment date can not be in the past, Try again")
                     else:
                         mother["appointments"].append(appointment_date.isoformat())
+                        save_mother_record()
                         print("Appointment date set successfully")
                         return
                 except ValueError:
@@ -316,8 +320,9 @@ Both mother and baby need appropriate follow-up care.
 """
 
 }
-
+# ==========================================
 # Display maternal health education library
+# ==========================================
 def health_education_library():
 
     while True:
@@ -345,7 +350,30 @@ def health_education_library():
         else:
 
             print("Invalid selection. Please try again.")       
+
                         
+# ====================================================
+# Using JSON object to save a Mother Record Permanently
+# ====================================================
+def save_mother_record():
+    with open("mothers.json", "w", encoding="utf-8") as file:
+        json.dump(mothers, file, indent=4)
+    print("Mother records saved successfully!")
+        
+
+# ===========================================
+# Load the Saved JSON object Mother Record
+# ===========================================
+
+def load_saved_mother():
+    global mothers
+    try:
+        with open("mothers.json", "r", encoding="utf-8") as file:
+            mothers = json.load(file)
+        print("Mother Record loaded Successfully")
+    except FileNotFoundError:
+        mothers =[]
+        print("No existing records Found. Starting a new database")
 
 
 # ====================================
@@ -370,6 +398,7 @@ def main_menu():
         if choice == "1":
             mother_record = register_mother()
             mothers.append(mother_record)
+            save_mother_record()
 
         elif choice == "2":
             if len(mothers) > 0:
@@ -400,5 +429,5 @@ def main_menu():
         else:
             print("\nInvalid choice. Please try again.")
 
-
+load_saved_mother()
 main_menu()
