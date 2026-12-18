@@ -11,7 +11,7 @@
 
 MamaCare Connect is a maternal health education and care-support application designed to explore how digital technology can improve access to maternal health information and support continuity of care, particularly for women in rural communities of Uganda.
 
-The proposed system will provide a digital platform for mothers and authorised healthcare workers to support maternal health education, antenatal appointment tracking, visit documentation and postnatal follow-up.
+The proposed system will provide a digital platform for mothers and authorized healthcare workers to support maternal health education, antenatal appointment tracking, visit documentation and postnatal follow-up.
 
 The initial version is being developed as a Python-based prototype to demonstrate fundamental programming and software development skills.
 
@@ -21,15 +21,15 @@ Women in rural communities may experience challenges accessing timely maternal h
 
 Healthcare facilities provide essential services, including maternal health education, antenatal investigations, ultrasound examinations, maternal monitoring and postnatal care.
 
-MamaCare Connect explores how a digital application could complement these services by improving access to educational information, appointment organisation and communication between mothers and healthcare workers.
+MamaCare Connect explores how a digital application could complement these services by improving access to educational information, appointment organization and communication between mothers and healthcare workers.
 
 ## 3. Project Objectives
 
 The project aims to:
 
 - Provide accessible maternal health education.
-- Help mothers organise and track antenatal appointments.
-- Support authorised healthcare workers in documenting visits and follow-up information.
+- Help mothers organize and track antenatal appointments.
+- Support authorized healthcare workers in documenting visits and follow-up information.
 - Provide educational information for the postnatal period.
 - Establish a foundation for future multilingual support.
 - Explore how digital technology can contribute to improved maternal healthcare access.
@@ -47,7 +47,7 @@ The project aims to:
 - Register mothers.
 - Document antenatal visits.
 - Record verified maternal health information.
-- Organise appointments and follow-up activities.
+- Organize appointments and follow-up activities.
 
 ## 5. Initial Project Features
 
@@ -66,7 +66,7 @@ The first version will focus on the following features:
 
 The initial prototype will be developed using Python.
 
-Through this project, the developer will practise:
+Through this project, the developer will practice:
 
 - Variables and data types.
 - User input and output.
@@ -101,7 +101,7 @@ Any future implementation involving actual maternal health information will requ
 
 ## 9. Project Vision
 
-The long-term vision is to explore how accessible digital technology, data science and responsible artificial intelligence can contribute to improved maternal health education and continuity of care in underserved communities.
+The long-term vision is to explore how accessible digital technology, data science and responsible artificial intelligence can contribute to improved maternal health education and continuity of care in under served communities.
 
 ## 10. Project Development Approach
 
