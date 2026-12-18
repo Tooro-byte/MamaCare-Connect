@@ -160,7 +160,7 @@ The long-term vision is to explore how accessible digital technology, data scien
 
 MamaCare Connect is an exploration of how practical software development can address real community needs and potentially complement existing maternal healthcare services.
 
-## 12. Project Development Approach
+## 12. Project Development Approach.
 
 Development takes place in stages, beginning with a basic Python application and gradually introducing more advanced software development concepts.
 
